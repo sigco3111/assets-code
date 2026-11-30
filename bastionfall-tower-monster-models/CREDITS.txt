@@ -1,0 +1,2 @@
+Bastionfall by Chris Edwards (MIT, https://github.com/ChrisEdwards/bastionfall). Collected 2026-11-30 from the original English source (commit 7c6dd22), not the Korean fork.
+No art or audio files: everything is generated in code.

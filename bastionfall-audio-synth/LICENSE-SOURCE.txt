@@ -1,0 +1,3 @@
+License source: Bastionfall repository LICENSE (MIT, Copyright (c) 2026 Chris Edwards), https://github.com/ChrisEdwards/bastionfall/blob/main/LICENSE.
+Repo README: every tower, enemy and UI icon is a 3D model built in code; procedural textures and audio, no art or audio files.
+Checked 2026-11-30.

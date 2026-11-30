@@ -1,0 +1,15 @@
+{
+ "name": "Bastionfall 합성 사운드·음악 엔진 (WebAudio, MIT)",
+ "slug": "bastionfall-audio-synth",
+ "zip": "bastionfall-audio-synth.zip",
+ "file": "bastionfall-audio-synth/bastionfall-audio-synth.zip",
+ "author": "Chris Edwards",
+ "url": "https://github.com/ChrisEdwards/bastionfall",
+ "license": "MIT",
+ "attr": "required (MIT): Copyright (c) 2026 Chris Edwards — 저작권·허가 고지 유지",
+ "date": "2026-11-30",
+ "tags": "code,javascript,webaudio,audio,synth,sfx,music,procedural,tower-defense,generative",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (오디오)",
+ "notes": "audio.js 649줄+music.js 694줄: 효과음·배경음악 전량 실행 중 합성(음원 파일 없음). three 불필요. node --check 통과, 브라우저 재생은 미검증"
+}

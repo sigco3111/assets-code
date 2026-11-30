@@ -165,3 +165,21 @@
 - 파일: `dont-look-away-chapel-code/dont-look-away-chapel-code.zip`
 - 제작: Blendi Bylygbashi (Patch @blendi), Majid Manzarpour (Dungeon Forge) / 라이선스: MIT / 원본: https://patch.gg/games/blendi/dont-look-away
 - 비고: stone/stonework(석재 셰이더·기둥·리브·포장), contact-shadows, flashlight·illumination, angels·visibility(보이는 동안 멈추는 천사, 반사 포함 시야 판정), temporal, navigation(길찾기), horror, audio(코드 합성 소리), power-cabinet, world(예배당 구성) 등 src 전체 TS 1,900줄
+
+### Bastionfall 합성 사운드·음악 엔진 (WebAudio)
+![미리보기](bastionfall-audio-synth/preview.png)
+- 파일: `bastionfall-audio-synth/bastionfall-audio-synth.zip` (JavaScript 2개: 효과음 합성·믹서 audio.js, 코드 생성 음악 music.js)
+- 제작: Chris Edwards / 라이선스: MIT / 원본: https://github.com/ChrisEdwards/bastionfall
+- 비고: 녹음 파일 없이 전량 실행 중 합성. 원작 영문 소스 수록. 구문 검사 통과, 브라우저 재생 미검증
+
+### Bastionfall 절차적 타워·몬스터 3D 모델 코드 (three.js)
+![미리보기](bastionfall-tower-monster-models/preview.png)
+- 파일: `bastionfall-tower-monster-models/bastionfall-tower-monster-models.zip` (JavaScript 2개: 타워 5종·몬스터 빌더·애니메이션 models.js, 절차적 텍스처 textures.js)
+- 제작: Chris Edwards / 라이선스: MIT / 원본: https://github.com/ChrisEdwards/bastionfall
+- 비고: 모델·텍스처 파일 없이 코드로 생성. three 0.187 필요. 단독 실행 미검증
+
+### Bastionfall 하늘섬 헥스 월드·지형·이펙트 코드 (three.js)
+![미리보기](bastionfall-world-terrain-fx/preview.png)
+- 파일: `bastionfall-world-terrain-fx/bastionfall-world-terrain-fx.zip` (JavaScript 7개: 헥스 좌표·경로·설정, 고도 지형, 월드 배치, 파티클 이펙트, 블룸 후처리)
+- 제작: Chris Edwards / 라이선스: MIT / 원본: https://github.com/ChrisEdwards/bastionfall
+- 비고: world.js가 타워·몬스터 모델 팩의 models.js·textures.js를 import. 단독 실행 미검증

@@ -1,0 +1,15 @@
+{
+ "name": "Bastionfall 하늘섬 헥스 월드·지형·이펙트 코드 (three.js, MIT)",
+ "slug": "bastionfall-world-terrain-fx",
+ "zip": "bastionfall-world-terrain-fx.zip",
+ "file": "bastionfall-world-terrain-fx/bastionfall-world-terrain-fx.zip",
+ "author": "Chris Edwards",
+ "url": "https://github.com/ChrisEdwards/bastionfall",
+ "license": "MIT",
+ "attr": "required (MIT): Copyright (c) 2026 Chris Edwards — 저작권·허가 고지 유지",
+ "date": "2026-11-30",
+ "tags": "code,javascript,threejs,3d,procedural,hex,terrain,world,sky-island,particles,bloom,postprocessing,tower-defense",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (3D)",
+ "notes": "헥스 좌표·경로·지형·월드·파티클·후처리 코드 전체. three 0.187 필요. world.js는 models.js·textures.js(bastionfall-tower-monster-models 팩)를 import. node --check 통과, 단독 실행은 미검증"
+}
