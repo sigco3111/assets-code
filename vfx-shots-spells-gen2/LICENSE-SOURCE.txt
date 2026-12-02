@@ -1,0 +1,6 @@
+Source: https://github.com/achrefelouafi/VFXPlaygroundGen2ThreeJS
+License: MIT
+Checked: 2026-12-02 (default branch main clone, HEAD 1cbd239)
+Quote: MIT License / Copyright (c) 2026 mohamedachrefelouafi
+Dependency: three, lil-gui (npm, not bundled)
+Bundled media: GLB 4개 (blender 스크립트 생성)

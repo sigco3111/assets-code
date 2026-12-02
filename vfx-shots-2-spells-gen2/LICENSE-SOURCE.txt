@@ -1,0 +1,6 @@
+Source: https://github.com/achrefelouafi/VFXPlayground2Gen2ThreeJS
+License: MIT
+Checked: 2026-12-02 (default branch main clone, HEAD 71133a7)
+Quote: MIT License / Copyright (c) 2026 mohamedachrefelouafi
+Dependency: three, lil-gui (npm, not bundled)
+Bundled media: none
