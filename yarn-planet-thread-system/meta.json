@@ -1,0 +1,13 @@
+{
+ "name": "털실 행성 털실 실 시스템 코드",
+ "slug": "yarn-planet-thread-system",
+ "zip": "yarn-planet-thread-system.zip",
+ "file": "yarn-planet-thread-system/yarn-planet-thread-system.zip",
+ "author": "Maker Jackie",
+ "url": "https://github.com/makerjackie/yarn-planet",
+ "license": "MIT",
+ "date": "2026-12-02",
+ "tags": "code,typescript,threejs,thread,yarn,cord,path,procedural,3d",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (3D)"
+}

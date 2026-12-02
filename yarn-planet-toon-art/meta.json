@@ -1,0 +1,13 @@
+{
+ "name": "털실 행성 툰 셰이더·종이→컬러 부활·하늘 코드",
+ "slug": "yarn-planet-toon-art",
+ "zip": "yarn-planet-toon-art.zip",
+ "file": "yarn-planet-toon-art/yarn-planet-toon-art.zip",
+ "author": "Maker Jackie",
+ "url": "https://github.com/makerjackie/yarn-planet",
+ "license": "MIT",
+ "date": "2026-12-02",
+ "tags": "code,typescript,threejs,toon,outline,shader,sky,water,procedural,3d",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (3D)"
+}

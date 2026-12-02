@@ -1,0 +1,13 @@
+{
+ "name": "털실 행성 절차적 캐릭터 코드",
+ "slug": "yarn-planet-character-toolkit",
+ "zip": "yarn-planet-character-toolkit.zip",
+ "file": "yarn-planet-character-toolkit/yarn-planet-character-toolkit.zip",
+ "author": "Maker Jackie",
+ "url": "https://github.com/makerjackie/yarn-planet",
+ "license": "MIT",
+ "date": "2026-12-02",
+ "tags": "code,typescript,threejs,character,humanoid,rig,animation,procedural,3d",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (3D)"
+}

@@ -183,3 +183,23 @@
 - 파일: `bastionfall-world-terrain-fx/bastionfall-world-terrain-fx.zip` (JavaScript 7개: 헥스 좌표·경로·설정, 고도 지형, 월드 배치, 파티클 이펙트, 블룸 후처리)
 - 제작: Chris Edwards / 라이선스: MIT / 원본: https://github.com/ChrisEdwards/bastionfall
 - 비고: world.js가 타워·몬스터 모델 팩의 models.js·textures.js를 import. 단독 실행 미검증
+
+### 털실 행성 툰 셰이더·종이→컬러 부활·하늘 코드
+- 파일: `yarn-planet-toon-art/yarn-planet-toon-art.zip` (툰 셰이딩+잉크 외곽선, 종이에서 색이 살아나는 부활 효과, 물, 천체·하늘)
+- 제작: Maker Jackie / 라이선스: MIT / 원본: https://github.com/makerjackie/yarn-planet
+- 비고: 코드 전용. 다른 모듈 import로 단독 빌드 미검증. 참고용 원본
+
+### 털실 행성 털실 실 시스템 코드
+- 파일: `yarn-planet-thread-system/yarn-planet-thread-system.zip` (털실 코드(cord)·경로·소품·소켓·셰이더로 실을 이어 가는 퍼즐 기구)
+- 제작: Maker Jackie / 라이선스: MIT / 원본: https://github.com/makerjackie/yarn-planet
+- 비고: 코드 전용. 다른 모듈 import로 단독 빌드 미검증. 참고용 원본
+
+### 털실 행성 합성 음악·효과음 엔진
+- 파일: `yarn-planet-audio-synth/yarn-planet-audio-synth.zip` (WebAudio 합성 음악·효과음·환경음·음악 이론 유틸; 녹음 파일 없음)
+- 제작: Maker Jackie / 라이선스: MIT / 원본: https://github.com/makerjackie/yarn-planet
+- 비고: 코드 전용. 다른 모듈 import로 단독 빌드 미검증. 참고용 원본
+
+### 털실 행성 절차적 캐릭터 코드
+- 파일: `yarn-planet-character-toolkit/yarn-planet-character-toolkit.zip` (휴머노이드·고양이 파츠, 애니메이터, 스킨, 재질을 코드로 생성하는 캐릭터 도구)
+- 제작: Maker Jackie / 라이선스: MIT / 원본: https://github.com/makerjackie/yarn-planet
+- 비고: 코드 전용. 다른 모듈 import로 단독 빌드 미검증. 참고용 원본

@@ -1,0 +1,6 @@
+털실 행성 털실 실 시스템 코드
+
+Original code: yarn-planet by Maker Jackie
+https://github.com/makerjackie/yarn-planet (MIT, Copyright (c) 2026 Maker Jackie)
+Upstream LICENSE applies and is included as LICENSE.txt.
+Extracted by the yarn-planet-offline fork (https://github.com/sigco3111/yarn-planet-offline).

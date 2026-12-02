@@ -1,0 +1,13 @@
+{
+ "name": "털실 행성 합성 음악·효과음 엔진",
+ "slug": "yarn-planet-audio-synth",
+ "zip": "yarn-planet-audio-synth.zip",
+ "file": "yarn-planet-audio-synth/yarn-planet-audio-synth.zip",
+ "author": "Maker Jackie",
+ "url": "https://github.com/makerjackie/yarn-planet",
+ "license": "MIT",
+ "date": "2026-12-02",
+ "tags": "code,typescript,webaudio,synth,music,sfx,ambience,procedural,audio",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (오디오)"
+}

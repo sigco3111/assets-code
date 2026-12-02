@@ -1,0 +1,4 @@
+Source: https://github.com/makerjackie/yarn-planet
+License: MIT
+Checked: 2026-12-02 (upstream LICENSE file, Copyright (c) 2026 Maker Jackie)
+Code-only pack: no bundled images, models or audio.
