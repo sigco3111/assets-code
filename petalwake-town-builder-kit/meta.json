@@ -1,0 +1,14 @@
+{
+ "name": "Petalwake 타운 건물·소품 생성 키트 (Blender 스크립트, MIT)",
+ "slug": "petalwake-town-builder-kit",
+ "zip": "petalwake-town-builder-kit.zip",
+ "author": "Jacob Miller",
+ "url": "https://github.com/king001gg/Windborne-Courier",
+ "license": "MIT",
+ "attr": "required (MIT): Copyright (c) 2026 Jacob Miller — 저작권·허가 고지 유지",
+ "date": "2026-12-04",
+ "tags": "code,python,blender,town,building,generator,procedural,props,3d",
+ "notes": "tools/town(건물·소품 파트, 배치, 지형 맞춤, 텍스처 패킹) + tools/blender(GLB 가공·검사) 전체. Blender 5.2 + Python 필요. 원작자 직접 작성 코드, 실행은 미검증",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (도구)"
+}

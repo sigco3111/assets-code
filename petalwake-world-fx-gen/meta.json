@@ -1,0 +1,14 @@
+{
+ "name": "Petalwake 지형 베이크·해안 소품·와류 FX·절차적 사운드 (three.js, MIT)",
+ "slug": "petalwake-world-fx-gen",
+ "zip": "petalwake-world-fx-gen.zip",
+ "author": "Jacob Miller",
+ "url": "https://github.com/king001gg/Windborne-Courier",
+ "license": "MIT",
+ "attr": "required (MIT): Copyright (c) 2026 Jacob Miller — 저작권·허가 고지 유지",
+ "date": "2026-12-04",
+ "tags": "code,javascript,threejs,terrain,bake,shore,particles,vortex,fx,webaudio,procedural",
+ "notes": "tools/terrain(고도장 베이크), tools/shore(해안 소품 생성), src/fx(꼬리 와류·입자·바람), src/audio(WebAudio 절차적 사운드). three 0.187 필요. node --check 통과, 단독 실행 미검증",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (3D)"
+}
