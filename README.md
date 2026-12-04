@@ -213,3 +213,18 @@
 - 파일: `vfx-shots-2-spells-gen2/vfx-shots-2-spells-gen2.zip`
 - 제작: mohamedachrefelouafi / 라이선스: MIT / 원본: https://github.com/achrefelouafi/VFXPlayground2Gen2ThreeJS
 - 비고: 주문 10종(Ink Kraken·Event Horizon·Tempest Crown·Paper Dragon·Thousand Blades·Blood Eclipse·Glitch Cascade·Sakura Tempest·Starfall Barrage·Maelstrom Tide)과 코어·이펙트·셰이더·파티클·포스트프로세싱·VFX 에디터(lil-gui) 소스 참고용 원본. 제외: Mixamo류 캐릭터 FBX(Idle·cast1~3·dummy.fbx)·diffuse.png(출처 불명·재배포 불확실), cathedral 텍스처 4장(출처 확인 불가), spruit_sunrise.hdr(출처 표기 없음; Poly Haven CC0는 이미 별도 수록), contact/p.jpg(용도 불명), docs/screenshots(미리보기만). npm 의존 미번들, 빌드 미검증
+
+### Twin Rails WebAudio 합성 사운드 엔진 (MIT)
+- 파일: `twin-rails-audio-synth/twin-rails-audio-synth.zip` (84-audio(믹서 그래프·음성 한도·시작/일시정지 정책) + 92-sound(전량 합성 효과음·위치 기반 앰비언스·놀이공원 오르간 음악). javascript 스크립트)
+- 제작: Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors) / 라이선스: MIT / 원본: https://github.com/flatpanda/twin-rails
+- 비고: 84-audio(믹서 그래프·음성 한도·시작/일시정지 정책) + 92-sound(전량 합성 효과음·위치 기반 앰비언스·놀이공원 오르간 음악). 샘플 없이 코드만으로 동작. 단독 실행 미검증, 게임 결합 참고용
+
+### Twin Rails 공원 지형·맵 생성기 (MIT)
+- 파일: `twin-rails-park-terrain-gen/twin-rails-park-terrain-gen.zip` (16/17-mapgen(시나리오 맵 스타일 생성: 릴리프·수면·지표 믹스·소유/매각 구역), 30-terrain(지형 편집·높이 연산), 14-grass(잔디 식생). javascript 스크립트)
+- 제작: Twin Rails Park Tycoon contributors / 라이선스: MIT / 원본: https://github.com/flatpanda/twin-rails
+- 비고: 16/17-mapgen(시나리오 맵 스타일 생성: 릴리프·수면·지표 믹스·소유/매각 구역), 30-terrain(지형 편집·높이 연산), 14-grass(잔디 식생). 순수 JS, 외부 에셋 없음. 단독 실행 미검증, 참고용
+
+### Twin Rails 클래식 아이소메트릭 놀이기구·풍경 픽셀아트 코드 (MIT)
+- 파일: `twin-rails-classic-ride-art/twin-rails-classic-ride-art.zip` (클래식 스킨 아이소메트릭 렌더러: 지형 타일·풍경(나무/분수 등)·플랫라이드·트랙(코스터) 그리기 코드. javascript 스크립트)
+- 제작: Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors) / 라이선스: MIT / 원본: https://github.com/flatpanda/twin-rails
+- 비고: 클래식 스킨 아이소메트릭 렌더러: 지형 타일·풍경(나무/분수 등)·플랫라이드·트랙(코스터) 그리기 코드. 텍스처 없이 전부 코드로 그림. Lift Hill Tycoon 아트 코드 계승(파일 내 표기). 단독 실행 미검증, 참고용

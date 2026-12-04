@@ -1,0 +1,14 @@
+{
+ "name": "Twin Rails 클래식 아이소메트릭 놀이기구·풍경 픽셀아트 코드 (MIT)",
+ "slug": "twin-rails-classic-ride-art",
+ "zip": "twin-rails-classic-ride-art.zip",
+ "author": "Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors)",
+ "url": "https://github.com/flatpanda/twin-rails",
+ "license": "MIT",
+ "attr": "required (MIT): Copyright (c) 2026 Lift Hill Tycoon contributors 및 Twin Rails Park Tycoon contributors — 저작권·허가 고지 유지",
+ "date": "2026-12-04",
+ "tags": "code,javascript,isometric,pixelart,rides,coaster,scenery,renderer,procedural,tycoon",
+ "notes": "클래식 스킨 아이소메트릭 렌더러: 지형 타일·풍경(나무/분수 등)·플랫라이드·트랙(코스터) 그리기 코드. 텍스처 없이 전부 코드로 그림. Lift Hill Tycoon 아트 코드 계승(파일 내 표기). 단독 실행 미검증, 참고용",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (렌더링)"
+}

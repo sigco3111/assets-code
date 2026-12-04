@@ -1,0 +1,5 @@
+원작: Twin Rails Park Tycoon — https://github.com/flatpanda/twin-rails (MIT, Copyright (c) 2026 Lift Hill Tycoon contributors 및 Twin Rails Park Tycoon contributors — 저작권·허가 고지 유지). 전량 코드 생성(외부 텍스처·샘플 없음).
+일부 블록은 Lift Hill Tycoon(동일 저작자, MIT) 계승 — 파일 내 `// Adapted from Lift Hill Tycoon (MIT)` 표기 참조.
+
+수록: 74-classic-core(프레임/팔레트), 75-classic-terrain(지형), 76-classic-scenery+76a(풍경·소품), 77-classic-rides(플랫라이드), 77-classic-track(트랙)
+수집일: 2026-12-04

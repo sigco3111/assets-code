@@ -1,0 +1,14 @@
+{
+ "name": "Twin Rails 공원 지형·맵 생성기 (MIT)",
+ "slug": "twin-rails-park-terrain-gen",
+ "zip": "twin-rails-park-terrain-gen.zip",
+ "author": "Twin Rails Park Tycoon contributors",
+ "url": "https://github.com/flatpanda/twin-rails",
+ "license": "MIT",
+ "attr": "required (MIT): Copyright (c) 2026 Twin Rails Park Tycoon contributors — 저작권·허가 고지 유지",
+ "date": "2026-12-04",
+ "tags": "code,javascript,procedural,terrain,mapgen,heightmap,vegetation,park,tycoon",
+ "notes": "16/17-mapgen(시나리오 맵 스타일 생성: 릴리프·수면·지표 믹스·소유/매각 구역), 30-terrain(지형 편집·높이 연산), 14-grass(잔디 식생). 순수 JS, 외부 에셋 없음. 단독 실행 미검증, 참고용",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (생성기)"
+}

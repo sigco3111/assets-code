@@ -1,0 +1,5 @@
+원작: Twin Rails Park Tycoon — https://github.com/flatpanda/twin-rails (MIT, Copyright (c) 2026 Twin Rails Park Tycoon contributors (일부 블록 Lift Hill Tycoon contributors, 동일 MIT) — 저작권·허가 고지 유지). 전량 코드 생성(외부 텍스처·샘플 없음).
+일부 블록은 Lift Hill Tycoon(동일 저작자, MIT) 계승 — 파일 내 `// Adapted from Lift Hill Tycoon (MIT)` 표기 참조.
+
+수록: 84-audio.ui.js(믹서·레지스트리), 92-sound.ui.js(효과음·앰비언스·음악 전부 WebAudio 합성)
+수집일: 2026-12-04
