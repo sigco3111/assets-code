@@ -1,0 +1,6 @@
+Maple Run 합성 음악·효과음 코드 (WebAudio)
+
+Original: maple-run-fable by Maple Run authors (nanha0130)
+https://github.com/nanha0130/maple-run-fable (MIT, Copyright (c) 2026 Maple Run authors)
+Upstream LICENSE applies and is included as LICENSE.txt.
+Extracted via the maple-run-fable-ko fork (https://github.com/sigco3111/maple-run-fable-ko).

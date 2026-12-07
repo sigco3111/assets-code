@@ -1,0 +1,14 @@
+{
+ "name": "Maple Run 절차적 텍스처·하늘 코드 (PlayCanvas)",
+ "slug": "maple-run-procedural-art",
+ "zip": "maple-run-procedural-art.zip",
+ "file": "maple-run-procedural-art/maple-run-procedural-art.zip",
+ "author": "Maple Run authors (nanha0130)",
+ "url": "https://github.com/nanha0130/maple-run-fable",
+ "license": "MIT",
+ "date": "2026-12-08",
+ "tags": "code,javascript,playcanvas,procedural,texture,sky,canvas,leaf,water,3d",
+ "preview": "preview.jpg",
+ "kind": "코드 모듈 (3D)",
+ "desc": "캔버스로 낙엽·자갈·나무결·논·물·하늘·산 능선 등 텍스처를 코드로 그리는 모듈(art.js)과 PlayCanvas 헬퍼(gfx.js). 이미지 파일 없음."
+}

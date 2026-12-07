@@ -1,0 +1,14 @@
+{
+ "name": "Maple Run 합성 음악·효과음 코드 (WebAudio)",
+ "slug": "maple-run-audio-synth",
+ "zip": "maple-run-audio-synth.zip",
+ "file": "maple-run-audio-synth/maple-run-audio-synth.zip",
+ "author": "Maple Run authors (nanha0130)",
+ "url": "https://github.com/nanha0130/maple-run-fable",
+ "license": "MIT",
+ "date": "2026-12-08",
+ "tags": "code,javascript,webaudio,synth,music,sfx,procedural,audio",
+ "preview": "preview.jpg",
+ "kind": "코드 모듈 (오디오)",
+ "desc": "WebAudio로 음악과 효과음을 실시간 합성하는 단일 모듈(audio.js). 녹음 파일 없음, 외부 import 없음."
+}
