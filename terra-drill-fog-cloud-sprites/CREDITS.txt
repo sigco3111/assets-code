@@ -1,4 +1,5 @@
 Terra Drill fog cloud sprites
 제작자: sigco3111 (본인 프로젝트 코드)
 출처: https://github.com/sigco3111/terra-drill
-라이선스: 미정 (소유자 결정 대기)
+라이선스: MIT (소유자 결정 2026-12-08)
+표기: required (MIT): Copyright (c) 2026 sigco3111 — 저작권·허가 고지 유지

@@ -1,0 +1,14 @@
+{
+ "name": "테라 드릴 안개형 구름 스프라이트 (MIT)",
+ "slug": "terra-drill-fog-cloud-sprites",
+ "zip": "terra-drill-fog-cloud-sprites.zip",
+ "author": "sigco3111 (본인 프로젝트)",
+ "url": "https://github.com/sigco3111/terra-drill",
+ "license": "MIT",
+ "attr": "required (MIT): Copyright (c) 2026 sigco3111 — 저작권·허가 고지 유지",
+ "date": "2026-12-07",
+ "tags": "code,javascript,threejs,cloud,sprite,canvas",
+ "notes": "캔버스 방사형 그라데이션 퍼프 + THREE.Sprite 구름, 반사 번쩍임 줄이는 SpriteMaterial 설정. 라이선스 MIT 확정(2026-12-08, 사용자 결정). 단독 실행 미검증, 참고용",
+ "preview": "preview.png",
+ "kind": "코드 모듈"
+}
