@@ -1,0 +1,3 @@
+Source: https://github.com/sigco3111/terra-drill
+License: unknown (owner own code, decision pending)
+Checked: 2026-12-07
