@@ -1,0 +1,14 @@
+{
+ "name": "VIBEVILLE 해안 마을 절차적 3D 코드 (MIT)",
+ "slug": "vibeville-coastal-town-code",
+ "zip": "vibeville-coastal-town-code.zip",
+ "author": "MakerJackie",
+ "url": "https://github.com/makerjackie/vibeville-remake",
+ "license": "MIT",
+ "attr": "required (MIT): Copyright (c) 2026 MakerJackie — 저작권·허가 고지 유지",
+ "date": "2026-12-09",
+ "tags": "code,typescript,threejs,procedural,town,buildings,windmill,vegetation,trees,characters,geese,water,reflection,brushwork,gouache,clouds,day-night,lighting",
+ "notes": "TypeScript ~3,800행, Three.js 단일 의존. 코드 생성 해안 마을: 건물(코티지·블루하우스·헛간·풍차)·항구, 식생(나무 5종·풀 5종·밭), 캐릭터(여행자·거위 4마리 무리·양), 구아슈 붓터치 머티리얼, 반사 수면, 구름·하늘, 낮/황혼/밤 조명. 외부 모델·텍스처 없음(cumulus.png는 코드 베이크 구름 아틀라스). Danny Postma 원작의 비공식 리메이크 — 장면 디자인은 원작자 소유이므로 모듈 단위 재사용만. 원작자 저작물(refs/·shots/·reference-grid) 및 원작 재현 프롬프트(remake-kit·src/remake) 미수록. 실행 스캐폴딩+수집자 작성 모듈 미리보기 예제 포함",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (3D 월드)"
+}

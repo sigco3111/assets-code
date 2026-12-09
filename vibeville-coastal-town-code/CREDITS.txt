@@ -1,0 +1,8 @@
+원작: VIBEVILLE Remake — https://github.com/makerjackie/vibeville-remake (MIT, Copyright (c) 2026 MakerJackie — 저작권·허가 고지 유지). 전량 코드 생성(외부 모델·텍스처 없음; src/assets/cumulus.png는 저장소 스크립트로 베이크한 구름 산란 아틀라스).
+원작 콘셉트·장면 디자인·원 영상: Danny Postma의 VIBEVILLE (https://x.com/dannypostma/status/2125521082711244920) — MIT 아님. 모듈 코드 단위로만 재사용하고 장면 전체 룩을 통째로 복제하지 말 것.
+
+수록: src/ 전체(src/remake 제외) — 건물·항구·식생·캐릭터(여행자·거위 무리·양)·구아슈 붓터치 머티리얼·반사 수면·구름/하늘·낮/황혼/밤 조명, 실행 스캐폴딩(index.html·package.json·pnpm-lock.yaml·vite.config.ts·tsconfig.json), scripts/bake-clouds.mjs(구름 아틀라스 생성), README.md
+미리보기 예제: module-preview.html + src/module-preview.example.ts (수집자가 작성, 모듈 단위 시연용)
+미수록(원작자 저작물로 저장소 라이선스 예외): refs/, public/remake/refs/, public/remake/reference-grid.*, shots/ 내 비교 이미지
+미수록(수집자 판단): remake-kit/, src/remake/ — 원작 장면 재현용 프롬프트·페이지
+수집일: 2026-12-09

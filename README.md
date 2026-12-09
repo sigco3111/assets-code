@@ -228,3 +228,8 @@
 - 파일: `twin-rails-classic-ride-art/twin-rails-classic-ride-art.zip` (클래식 스킨 아이소메트릭 렌더러: 지형 타일·풍경(나무/분수 등)·플랫라이드·트랙(코스터) 그리기 코드. javascript 스크립트)
 - 제작: Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors) / 라이선스: MIT / 원본: https://github.com/flatpanda/twin-rails
 - 비고: 클래식 스킨 아이소메트릭 렌더러: 지형 타일·풍경(나무/분수 등)·플랫라이드·트랙(코스터) 그리기 코드. 텍스처 없이 전부 코드로 그림. Lift Hill Tycoon 아트 코드 계승(파일 내 표기). 단독 실행 미검증, 참고용
+
+### VIBEVILLE 해안 마을 절차적 3D 코드 (MIT)
+- 파일: `vibeville-coastal-town-code/vibeville-coastal-town-code.zip` (TypeScript ~3,800행, Three.js 단일 의존: 건물·항구·식생·캐릭터(여행자·거위 무리·양)·구아슈 붓터치 머티리얼·반사 수면·구름/하늘·낮/황혼/밤 조명. 실행 스캐폴딩+모듈 미리보기 예제 포함)
+- 제작: MakerJackie / 라이선스: MIT / 원본: https://github.com/makerjackie/vibeville-remake
+- 비고: 외부 모델·텍스처 없이 코드로 생성하는 해안 마을. Danny Postma 원작의 비공식 리메이크라 장면 디자인·콘셉트는 원작자 소유 — 모듈 단위 재사용만 권장. 원작자 저작물(refs/·shots/ 비교 이미지·reference-grid)과 원작 재현 프롬프트(remake-kit·src/remake)는 미수록. vite dev 실행 확인(2026-12-09, 헤드리스 렌더)
