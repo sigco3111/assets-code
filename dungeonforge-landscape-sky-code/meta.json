@@ -1,0 +1,13 @@
+{
+ "name": "던전 포지 풍경·하늘·지형 코드 (MIT)",
+ "slug": "dungeonforge-landscape-sky-code",
+ "zip": "dungeonforge-landscape-sky-code.zip",
+ "file": "dungeonforge-landscape-sky-code/dungeonforge-landscape-sky-code.zip",
+ "author": "Eduardo Morais",
+ "url": "https://github.com/edmorais/DungeonForge",
+ "license": "MIT",
+ "date": "2026-12-09",
+ "tags": "code,javascript,threejs,procedural,landscape,sky,terrain,trees,rocks,day-night,instancing",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (3D 월드)"
+}

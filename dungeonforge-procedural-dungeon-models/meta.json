@@ -1,0 +1,13 @@
+{
+ "name": "던전 포지 절차 생성 던전 3D 모델·텍스처 코드 (MIT)",
+ "slug": "dungeonforge-procedural-dungeon-models",
+ "zip": "dungeonforge-procedural-dungeon-models.zip",
+ "file": "dungeonforge-procedural-dungeon-models/dungeonforge-procedural-dungeon-models.zip",
+ "author": "Eduardo Morais",
+ "url": "https://github.com/edmorais/DungeonForge",
+ "license": "MIT",
+ "date": "2026-12-09",
+ "tags": "code,javascript,threejs,procedural,dungeon,furniture,walls,doors,traps,creatures,textures,torch,fantasy",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (3D 월드)"
+}

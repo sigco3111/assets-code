@@ -1,0 +1,3 @@
+원작: DungeonForge — https://github.com/edmorais/DungeonForge (MIT, Copyright (c) 2026 Eduardo Morais — 저작권·허가 고지 유지). 전량 코드 생성, 외부 모델·이미지·오디오 파일 없음.
+수록: 원본 영문 소스(한글화 전 커밋 94e22eb)의 src 일부, LICENSE.txt, package.json, README 발췌.
+수집일: 2026-12-09

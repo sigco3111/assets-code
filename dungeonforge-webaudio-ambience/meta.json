@@ -1,0 +1,13 @@
+{
+ "name": "던전 포지 WebAudio 환경음·효과음 합성 코드 (MIT)",
+ "slug": "dungeonforge-webaudio-ambience",
+ "zip": "dungeonforge-webaudio-ambience.zip",
+ "file": "dungeonforge-webaudio-ambience/dungeonforge-webaudio-ambience.zip",
+ "author": "Eduardo Morais",
+ "url": "https://github.com/edmorais/DungeonForge",
+ "license": "MIT",
+ "date": "2026-12-09",
+ "tags": "code,javascript,webaudio,synth,ambience,sfx,wind,fire,insects,drips,procedural,audio",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (오디오)"
+}
