@@ -233,3 +233,16 @@
 - 파일: `vibeville-coastal-town-code/vibeville-coastal-town-code.zip` (TypeScript ~3,800행, Three.js 단일 의존: 건물·항구·식생·캐릭터(여행자·거위 무리·양)·구아슈 붓터치 머티리얼·반사 수면·구름/하늘·낮/황혼/밤 조명. 실행 스캐폴딩+모듈 미리보기 예제 포함)
 - 제작: MakerJackie / 라이선스: MIT / 원본: https://github.com/makerjackie/vibeville-remake
 - 비고: 외부 모델·텍스처 없이 코드로 생성하는 해안 마을. Danny Postma 원작의 비공식 리메이크라 장면 디자인·콘셉트는 원작자 소유 — 모듈 단위 재사용만 권장. 원작자 저작물(refs/·shots/ 비교 이미지·reference-grid)과 원작 재현 프롬프트(remake-kit·src/remake)는 미수록. vite dev 실행 확인(2026-12-09, 헤드리스 렌더)
+
+### 던전 포지 절차 생성 던전 3D 모델·텍스처 코드 (MIT)
+- 파일: `dungeonforge-procedural-dungeon-models/dungeonforge-procedural-dungeon-models.zip` (JavaScript ~3,500행, Three.js: 벽·문·가구·함정·보물·몬스터·횃불·불꽃과 캔버스 절차 텍스처, 5 ft 격자 기준)
+- 제작: Eduardo Morais / 라이선스: MIT / 원본: https://github.com/edmorais/DungeonForge
+
+### 던전 포지 WebAudio 환경음·효과음 합성 코드 (MIT)
+- 파일: `dungeonforge-webaudio-ambience/dungeonforge-webaudio-ambience.zip` (JavaScript 141행, 의존성 없음: 바람·불·벌레·물방울·울림 환경음과 효과음, 녹음 파일 없음)
+- 제작: Eduardo Morais / 라이선스: MIT / 원본: https://github.com/edmorais/DungeonForge
+
+### 던전 포지 풍경·하늘·지형 코드 (MIT)
+- 파일: `dungeonforge-landscape-sky-code/dungeonforge-landscape-sky-code.zip` (JavaScript, Three.js: 풍경 프리셋·하늘·시간대 조명·지형 구멍 마스크·인스턴싱 배치)
+- 제작: Eduardo Morais / 라이선스: MIT / 원본: https://github.com/edmorais/DungeonForge
+- 비고: 다른 던전 포지 모듈(위 3D 모델 팩)에 의존, 단독 빌드 불가
