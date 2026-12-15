@@ -1,0 +1,15 @@
+{
+ "name": "Cinderwatch WebAudio 합성 효과음 31종·환경음·생성형 음악 코드",
+ "slug": "cinderwatch-audio-synth",
+ "zip": "cinderwatch-audio-synth.zip",
+ "file": "cinderwatch-audio-synth/cinderwatch-audio-synth.zip",
+ "author": "kevintngo",
+ "url": "https://github.com/kevintngo/cinderwatch",
+ "license": "MIT",
+ "attr": "required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 kevintngo)",
+ "date": "2026-12-15",
+ "tags": "code,javascript,webaudio,audio,sfx,music,synthesis,ambience,fantasy,tower-defense,medieval,procedural",
+ "notes": "JS 1파일 독립(원작 다른 파일 의존 없음). 31종 효과음·불/바람/긴장 환경음·생성형 음악. 헤드리스 Chrome 독립 실행 검증(31종 무음 없음, 오류 0). demo.html·test/capture.html 포함. MIT",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (음향)"
+}

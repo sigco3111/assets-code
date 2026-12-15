@@ -1,0 +1,15 @@
+{
+ "name": "Cinderwatch 절차적 몬스터 27종·보스 6종·타워 4종 생성 코드 (three.js)",
+ "slug": "cinderwatch-creatures-towers",
+ "zip": "cinderwatch-creatures-towers.zip",
+ "file": "cinderwatch-creatures-towers/cinderwatch-creatures-towers.zip",
+ "author": "kevintngo",
+ "url": "https://github.com/kevintngo/cinderwatch",
+ "license": "MIT",
+ "attr": "required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 kevintngo)",
+ "date": "2026-12-15",
+ "tags": "code,javascript,threejs,procedural,monster,boss,tower-defense,rig,animation,voxel,lowpoly,fantasy",
+ "notes": "핵심 4파일+엔진 의존 10파일(three.js r170 MIT 동봉). 몬스터 27종(보스 6)·타워 4종·보병. 헤드리스 Chrome 독립 실행 검증(27종 구동, 예외 0). 게임 규칙·UI·AI는 미포함, 이식 시 UI/sfx 스텁 필요(INTEGRATION.md). 한글 이름은 한글판 기준. MIT",
+ "preview": "preview.png",
+ "kind": "코드 모듈 (캐릭터·타워)"
+}

@@ -1,0 +1,7 @@
+Cinderwatch WebAudio 합성 효과음 31종·환경음·생성형 음악 코드
+
+Original work: Cinderwatch by kevintngo — https://github.com/kevintngo/cinderwatch (MIT, see LICENSE.txt)
+Korean fork: https://github.com/sigco3111/cinderwatch (commit f4e90b4)
+Scope: src/80-audio.js (620행) 단독
+three.js r170 (MIT) is bundled in vendor/ for the demo where noted; its license is vendor/LICENSE-three.txt.
+Collected and packaged 2026-12-15.

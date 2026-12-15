@@ -246,3 +246,18 @@
 - 파일: `dungeonforge-landscape-sky-code/dungeonforge-landscape-sky-code.zip` (JavaScript, Three.js: 풍경 프리셋·하늘·시간대 조명·지형 구멍 마스크·인스턴싱 배치)
 - 제작: Eduardo Morais / 라이선스: MIT / 원본: https://github.com/edmorais/DungeonForge
 - 비고: 다른 던전 포지 모듈(위 3D 모델 팩)에 의존, 단독 빌드 불가
+
+### Cinderwatch WebAudio 합성 효과음 31종·환경음·생성형 음악 코드
+- 파일: `cinderwatch-audio-synth/cinderwatch-audio-synth.zip` (JavaScript 1파일 독립(src/80-audio.js 620행) + demo.html + 캡처 테스트: 효과음 31종·불/바람 환경음·긴장도 반응 생성형 음악 전량 합성)
+- 제작: kevintngo / 라이선스: MIT / 원본: https://github.com/kevintngo/cinderwatch (한글판: https://github.com/sigco3111/cinderwatch)
+- 비고: 녹음 음원 0개 전량 합성. 헤드리스 Chrome 독립 실행 검증(31종 무음 없음, 오류 0, 2026-12-15; 파형 측정이며 청취 검증 아님). MIT 전문 LICENSE.txt 동봉
+
+### Cinderwatch 절차적 몬스터 27종·보스 6종·타워 4종 생성 코드 (three.js)
+- 파일: `cinderwatch-creatures-towers/cinderwatch-creatures-towers.zip` (JavaScript: 핵심 4파일(리그·바이어리·타워·몬스터) + 실행용 엔진 10파일 + three.js r170 + demo: 몬스터 27종(보스 6)·타워 4종(3단계)·보병·투사체)
+- 제작: kevintngo / 라이선스: MIT / 원본: https://github.com/kevintngo/cinderwatch (한글판: https://github.com/sigco3111/cinderwatch)
+- 비고: 원작 UI·AI·웨이브·오디오 없이 독립 실행 검증(몬스터 27종 구동·타워 업그레이드, 예외 0, 2026-12-15). 게임 규칙 미포함, 이식 시 UI/sfx 스텁 필요(INTEGRATION.md). 한글 이름은 한글판 기준. MIT 전문 LICENSE.txt 동봉
+
+### Cinderwatch 절차적 지형·텍스처·바이옴·날씨·이펙트 생성 코드 (three.js)
+- 파일: `cinderwatch-world-fx/cinderwatch-world-fx.zip` (JavaScript: 지형·바이옴 5종·텍스처 11층·소품·식생·날씨·FX·조명·후처리 렌더러 + three.js r170 + demo)
+- 제작: kevintngo / 라이선스: MIT / 원본: https://github.com/kevintngo/cinderwatch (한글판: https://github.com/sigco3111/cinderwatch)
+- 비고: 원작 게임 로직 없이 독립 실행 검증(바이옴 5종 실행·육안, 폭발 FX, 오류 0, 2026-12-15). 게임 규칙·UI 미포함. MIT 전문 LICENSE.txt 동봉

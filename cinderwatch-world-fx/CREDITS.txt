@@ -1,0 +1,7 @@
+Cinderwatch 절차적 지형·텍스처·바이옴·날씨·이펙트 생성 코드 (three.js)
+
+Original work: Cinderwatch by kevintngo — https://github.com/kevintngo/cinderwatch (MIT, see LICENSE.txt)
+Korean fork: https://github.com/sigco3111/cinderwatch (commit f4e90b4)
+Scope: src/10-gfx 29-biome 30-layout 31-terrain 32-props 33-flora 40-fx 41-weather (+ 00-util 20-post 렌더 기반) 약 2,600행
+three.js r170 (MIT) is bundled in vendor/ for the demo where noted; its license is vendor/LICENSE-three.txt.
+Collected and packaged 2026-12-15.

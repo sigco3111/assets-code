@@ -1,0 +1,7 @@
+Cinderwatch 절차적 몬스터 27종·보스 6종·타워 4종 생성 코드 (three.js)
+
+Original work: Cinderwatch by kevintngo — https://github.com/kevintngo/cinderwatch (MIT, see LICENSE.txt)
+Korean fork: https://github.com/sigco3111/cinderwatch (commit f4e90b4)
+Scope: src/50-rig.js 51-bestiary.js 60-towers.js 61-monsters.js (핵심 1,300여 행) + 실행에 필요한 엔진 파일 10개(00-util 10-gfx 20-post 29-biome 30-layout 31-terrain 32-props 33-flora 40-fx 41-weather)
+three.js r170 (MIT) is bundled in vendor/ for the demo where noted; its license is vendor/LICENSE-three.txt.
+Collected and packaged 2026-12-15.
