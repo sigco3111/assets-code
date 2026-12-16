@@ -1,0 +1,6 @@
+원작: Mykonos Island Voxels — https://github.com/boona13/mykonos-island-voxels (MIT, Copyright (c) 2026 boona13 — 저작권·허가 고지 유지).
+
+수록: src/ 전체(엔진·그리드·렌더러·입력·UI·오디오·저장), index.html, styles.css — 실행 스캐폴딩. MIT 전문은 LICENSE-SOURCE.txt.
+미수록: assets/ PNG 스프라이트(→ assets-2d-pixel mykonos-island-sprites 팩으로 별도 등록), OGG 음향 8개(권리 정보 없음), AI 디자인 목업·생성 프롬프트(asets reference.png, full city.png, mykonos_voxel_builder_prompt.md), netlify 배포 설정, tools/process_assets.py(이미지 크롭 스크립트).
+미리보기 preview.png: 원저장소의 디자인 목업 full city.png (실제 앱 화면이 아닌 제작자 목업 — MIT 범위 파일).
+수집일: 2026-12-16

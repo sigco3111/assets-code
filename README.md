@@ -261,3 +261,8 @@
 - 파일: `cinderwatch-world-fx/cinderwatch-world-fx.zip` (JavaScript: 지형·바이옴 5종·텍스처 11층·소품·식생·날씨·FX·조명·후처리 렌더러 + three.js r170 + demo)
 - 제작: kevintngo / 라이선스: MIT / 원본: https://github.com/kevintngo/cinderwatch (한글판: https://github.com/sigco3111/cinderwatch)
 - 비고: 원작 게임 로직 없이 독립 실행 검증(바이옴 5종 실행·육안, 폭발 FX, 오류 0, 2026-12-15). 게임 규칙·UI 미포함. MIT 전문 LICENSE.txt 동봉
+
+### 미코노스 아이소메트릭 아일랜드 빌더 엔진 코드 (MIT)
+- 파일: `mykonos-iso-engine-code/mykonos-iso-engine-code.zip` (순수 JS ES 모듈 ~5,200행, 무의존·무벌들: IsoGrid 좌표 변환, O(1) 점유 타일맵, 4계층 캐시 고DPI 렌더러, PNG 스프라이트 파이프라인+절차적 복셀 폴백, 마우스·터치·키보드 입력, 팔레트 UI, WebAudio 라우팅, localStorage 자동저장. index.html+styles.css 스캐폴딩 포함)
+- 제작: boona13 / 라이선스: MIT / 원본: https://github.com/boona13/mykonos-island-voxels
+- 비고: 스프라이트 PNG 111종은 assets-2d-pixel `mykonos-island-sprites` 팩에 별도 수록. OGG 음향 8개는 권리 정보 없어 미수록. PNG 없이도 절차적 폴백으로 그리므로 zip만으로 실행됨(미검증). MIT 전문 LICENSE-SOURCE.txt 동봉. 미리보기는 원작자 디자인 목업
