@@ -1,0 +1,14 @@
+{
+  "name": "클라우드 랩 볼류메트릭 구름 렌더러",
+  "repo": "assets-code",
+  "file": "cloud-lab-volumetric-renderer/cloud-lab-volumetric-renderer.zip",
+  "zip": "cloud-lab-volumetric-renderer.zip",
+  "preview": "preview.png",
+  "url": "https://github.com/lovisdotio/cloud-lab/tree/ca81df11147cdfc32b9a65cac83fc8c7dc6e5ba3/engine",
+  "license": "MIT",
+  "author": "Lovis Odin",
+  "attr": "Copyright (c) 2026 Lovis Odin 및 MIT 전문 보존",
+  "tags": "code,javascript,webgl2,glsl,cloud,procedural,sky,weather,구름,하늘",
+  "notes": "구름 유형 8종·조명 프리셋 7종. WebGL 2 독립 렌더러 및 GLSL·노이즈·한영 사용법. 정적 모델이 아님.",
+  "date": "2026-12-17"
+}
